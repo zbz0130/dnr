@@ -1,0 +1,62 @@
+973
+/home/likai/data/anaconda3/envs/lightweight/lib/python3.8/site-packages/torch/utils/checkpoint.py:31: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn("None of the inputs have requires_grad=True. Gradients will be None")
+[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 23, 23, 23, 23, 23, 23, 46, 46, 46, 46, 92, 92, 92, 92, 185, 110]
+batch_idx: 0, avg_sisdr: tensor([-7.3997], device='cuda:0'), avg_sdr: tensor([-8.2019], device='cuda:0')
+avg_speech_sisdr: tensor([-14.6783], device='cuda:0'), avg_speech_sdr: tensor([-14.7950], device='cuda:0')
+avg_effect_sisdr: tensor([-0.1954], device='cuda:0'), avg_effect_sdr: tensor([-1.7765], device='cuda:0')
+avg_music_sisdr: tensor([-7.3254], device='cuda:0'), avg_music_sdr: tensor([-8.0343], device='cuda:0')
+[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 23, 23, 23, 23, 23, 23, 46, 46, 46, 46, 92, 92, 92, 92, 185, 110]
+batch_idx: 1, avg_sisdr: tensor([-7.9658], device='cuda:0'), avg_sdr: tensor([-8.5421], device='cuda:0')
+avg_speech_sisdr: tensor([-13.9210], device='cuda:0'), avg_speech_sdr: tensor([-14.0754], device='cuda:0')
+avg_effect_sisdr: tensor([-1.6984], device='cuda:0'), avg_effect_sdr: tensor([-2.6796], device='cuda:0')
+avg_music_sisdr: tensor([-8.2781], device='cuda:0'), avg_music_sdr: tensor([-8.8713], device='cuda:0')
+[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 23, 23, 23, 23, 23, 23, 46, 46, 46, 46, 92, 92, 92, 92, 185, 110]
+batch_idx: 2, avg_sisdr: tensor([-11.7224], device='cuda:0'), avg_sdr: tensor([-12.0091], device='cuda:0')
+avg_speech_sisdr: tensor([-18.8033], device='cuda:0'), avg_speech_sdr: tensor([-18.8511], device='cuda:0')
+avg_effect_sisdr: tensor([-5.9799], device='cuda:0'), avg_effect_sdr: tensor([-6.4714], device='cuda:0')
+avg_music_sisdr: tensor([-10.3841], device='cuda:0'), avg_music_sdr: tensor([-10.7048], device='cuda:0')
+[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 23, 23, 23, 23, 23, 23, 46, 46, 46, 46, 92, 92, 92, 92, 185, 110]
+batch_idx: 3, avg_sisdr: tensor([-8.9173], device='cuda:0'), avg_sdr: tensor([-9.5026], device='cuda:0')
+avg_speech_sisdr: tensor([-17.4771], device='cuda:0'), avg_speech_sdr: tensor([-17.5496], device='cuda:0')
+avg_effect_sisdr: tensor([-2.3523], device='cuda:0'), avg_effect_sdr: tensor([-3.2514], device='cuda:0')
+avg_music_sisdr: tensor([-6.9224], device='cuda:0'), avg_music_sdr: tensor([-7.7068], device='cuda:0')
+[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 23, 23, 23, 23, 23, 23, 46, 46, 46, 46, 92, 92, 92, 92, 185, 110]
+batch_idx: 4, avg_sisdr: tensor([-9.0915], device='cuda:0'), avg_sdr: tensor([-9.7486], device='cuda:0')
+avg_speech_sisdr: tensor([-18.1961], device='cuda:0'), avg_speech_sdr: tensor([-18.2579], device='cuda:0')
+avg_effect_sisdr: tensor([-3.4119], device='cuda:0'), avg_effect_sdr: tensor([-4.3047], device='cuda:0')
+avg_music_sisdr: tensor([-5.6665], device='cuda:0'), avg_music_sdr: tensor([-6.6833], device='cuda:0')
+[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 23, 23, 23, 23, 23, 23, 46, 46, 46, 46, 92, 92, 92, 92, 185, 110]
+batch_idx: 5, avg_sisdr: tensor([-3.2737], device='cuda:0'), avg_sdr: tensor([-4.1509], device='cuda:0')
+avg_speech_sisdr: tensor([-8.8172], device='cuda:0'), avg_speech_sdr: tensor([-9.0243], device='cuda:0')
+avg_effect_sisdr: tensor([2.8696], device='cuda:0'), avg_effect_sdr: tensor([1.4449], device='cuda:0')
+avg_music_sisdr: tensor([-3.8736], device='cuda:0'), avg_music_sdr: tensor([-4.8732], device='cuda:0')
+[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 23, 23, 23, 23, 23, 23, 46, 46, 46, 46, 92, 92, 92, 92, 185, 110]
+batch_idx: 6, avg_sisdr: tensor([-6.2384], device='cuda:0'), avg_sdr: tensor([-7.1139], device='cuda:0')
+avg_speech_sisdr: tensor([-16.3493], device='cuda:0'), avg_speech_sdr: tensor([-16.4010], device='cuda:0')
+avg_effect_sisdr: tensor([3.3550], device='cuda:0'), avg_effect_sdr: tensor([1.7461], device='cuda:0')
+avg_music_sisdr: tensor([-5.7209], device='cuda:0'), avg_music_sdr: tensor([-6.6868], device='cuda:0')
+[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 23, 23, 23, 23, 23, 23, 46, 46, 46, 46, 92, 92, 92, 92, 185, 110]
+batch_idx: 7, avg_sisdr: tensor([-5.8567], device='cuda:0'), avg_sdr: tensor([-6.4017], device='cuda:0')
+avg_speech_sisdr: tensor([-13.4983], device='cuda:0'), avg_speech_sdr: tensor([-13.6140], device='cuda:0')
+avg_effect_sisdr: tensor([0.1266], device='cuda:0'), avg_effect_sdr: tensor([-0.7175], device='cuda:0')
+avg_music_sisdr: tensor([-4.1986], device='cuda:0'), avg_music_sdr: tensor([-4.8736], device='cuda:0')
+[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 23, 23, 23, 23, 23, 23, 46, 46, 46, 46, 92, 92, 92, 92, 185, 110]
+batch_idx: 8, avg_sisdr: tensor([-10.6803], device='cuda:0'), avg_sdr: tensor([-11.1424], device='cuda:0')
+avg_speech_sisdr: tensor([-17.4910], device='cuda:0'), avg_speech_sdr: tensor([-17.5653], device='cuda:0')
+avg_effect_sisdr: tensor([-5.4603], device='cuda:0'), avg_effect_sdr: tensor([-6.2819], device='cuda:0')
+avg_music_sisdr: tensor([-9.0894], device='cuda:0'), avg_music_sdr: tensor([-9.5801], device='cuda:0')
+[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 23, 23, 23, 23, 23, 23, 46, 46, 46, 46, 92, 92, 92, 92, 185, 110]
+batch_idx: 9, avg_sisdr: tensor([-9.6153], device='cuda:0'), avg_sdr: tensor([-10.3396], device='cuda:0')
+avg_speech_sisdr: tensor([-17.8519], device='cuda:0'), avg_speech_sdr: tensor([-17.9220], device='cuda:0')
+avg_effect_sisdr: tensor([-2.6925], device='cuda:0'), avg_effect_sdr: tensor([-4.2161], device='cuda:0')
+avg_music_sisdr: tensor([-8.3015], device='cuda:0'), avg_music_sdr: tensor([-8.8807], device='cuda:0')
+[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 23, 23, 23, 23, 23, 23, 46, 46, 46, 46, 92, 92, 92, 92, 185, 110]
+batch_idx: 10, avg_sisdr: tensor([-5.2774], device='cuda:0'), avg_sdr: tensor([-5.8406], device='cuda:0')
+avg_speech_sisdr: tensor([-12.1499], device='cuda:0'), avg_speech_sdr: tensor([-12.3021], device='cuda:0')
+avg_effect_sisdr: tensor([-0.7832], device='cuda:0'), avg_effect_sdr: tensor([-1.3074], device='cuda:0')
+avg_music_sisdr: tensor([-2.8990], device='cuda:0'), avg_music_sdr: tensor([-3.9124], device='cuda:0')
+batch_avg_sisdr: tensor([-0.0884], device='cuda:0'), batch_avg_sdr: tensor([-0.0956], device='cuda:0')
+batch_avg_speech_sisdr: tensor([-0.1739], device='cuda:0'), batch_avg_speech_sdr: tensor([-0.1751], device='cuda:0')
+batch_avg_effect_sisdr: tensor([-0.0167], device='cuda:0'), batch_avg_effect_sdr: tensor([-0.0286], device='cuda:0')
+batch_avg_music_sisdr: tensor([-0.0747], device='cuda:0'), batch_avg_music_sdr: tensor([-0.0830], device='cuda:0')
